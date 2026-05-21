@@ -1,0 +1,13 @@
+Package: newPackage
+Type: Package
+Title: Just for learning how to create R package
+Version: 0.1.0
+Authors@R: 
+    person("fang", "wang", email = "2240901696@qq.com", role = c("aut", "cre"))
+Maintainer: fang <2240901696@qq.com>
+Description: Just for learning how to create R package
+    Use four spaces when indenting paragraphs within the Description.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Config/roxygen2/version: 8.0.0
